@@ -6,9 +6,9 @@ Both systems are communicated using a JSON API to perform CRUD (Create, Read, Up
 ## Index
 
 * Setup
+    * [Docker](https://github.com/baiper06/rails-angular/wiki/03.-Docker)
     * [Backend Setup](https://github.com/baiper06/rails-angular/wiki/01.-Backend-setup)
     * [Frontend Setup](https://github.com/baiper06/rails-angular/wiki/02.-Frontend-setup)
-    * [Docker](https://github.com/baiper06/rails-angular/wiki/03.-Docker)
 
 * Testing 
     * [Unit tests](https://github.com/baiper06/rails-angular/wiki/06.-Unit-tests)
@@ -19,3 +19,6 @@ Both systems are communicated using a JSON API to perform CRUD (Create, Read, Up
     * [Filter and sorter](https://github.com/baiper06/rails-angular/wiki/05.-Filter-and-sorter)
 
 
+* Interfaces
+    * [Application Programming Interface](https://github.com/baiper06/rails-angular/wiki/09.-Application-Programming-Interface)
+    * [Graphical User Interface](https://github.com/baiper06/rails-angular/wiki/08.-Graphical-User-Interface)
