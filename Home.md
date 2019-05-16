@@ -14,4 +14,9 @@ Both systems are communicated using a JSON API to perform CRUD (Create, Read, Up
 
 [05. Filter and sorter](https://github.com/baiper06/rails-angular/wiki/05.-Filter-and-sorter)
 
+[06. Unit tests](https://github.com/baiper06/rails-angular/wiki/06.-Unit-tests)
+
+[07. Versioning strategy](https://github.com/baiper06/rails-angular/wiki/07.-Versioning-strategy)
+
+
 
